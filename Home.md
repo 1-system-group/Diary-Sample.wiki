@@ -1,1 +1,4 @@
-Welcome to the Diary-Sample wiki!
+# Diary-Sampleのwikiページへようこそ
+
+Diary-Sampleは日記のWebアプリケーションです。
+
