@@ -32,8 +32,9 @@
 ---
 
 # ASP.NET Core
-[マニュアル](https://docs.microsoft.com/ja-jp/aspnet/core/?view=aspnetcore-3.1)
+[マニュアル](https://docs.microsoft.com/ja-jp/aspnet/core/?view=aspnetcore-3.1)  
 
+[ASP.NET Core の基礎](https://docs.microsoft.com/ja-jp/aspnet/core/fundamentals/?view=aspnetcore-3.1)  
 ### MVCフレームワーク
 - #### [ASP.NET Core MVC](https://docs.microsoft.com/ja-jp/aspnet/core/mvc/overview?view=aspnetcore-3.1)
   - [Razor](https://docs.microsoft.com/ja-jp/aspnet/core/razor-pages/?view=aspnetcore-3.1&tabs=visual-studio)
