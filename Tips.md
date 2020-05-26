@@ -8,6 +8,8 @@
     - 改行コードは`LF`
     - それ以外は[EditorConfig の .NET コーディング規則の設定](https://docs.microsoft.com/ja-jp/visualstudio/ide/editorconfig-code-style-settings-reference?view=vs-2019)を元に設定
 
+    プロジェクトフォルダの直下に`.editorconfig`ファイルを置くと、Visual Studioの設定でなくこちらの設定が優先的に使われる。
+
 ### フォーマッタ
 - #### [dotnet-format](https://github.com/dotnet/format)  
   ある程度EditorConfigのルールに沿ってフォーマットしてくれる
@@ -27,10 +29,20 @@
   - [Nugetパッケージ](https://www.nuget.org/packages/Microsoft.CodeAnalysis.FxCopAnalyzers)
   - [インストール](https://docs.microsoft.com/ja-jp/visualstudio/code-quality/install-fxcop-analyzers?view=vs-2019)
 
-### [データベースプロバイダー](https://docs.microsoft.com/ja-jp/ef/core/providers/?tabs=dotnet-core-cli)
-- #### [MySql.Data.EntityFrameworkCore]()
+### ORM
+- #### [Entity Framework Core](https://docs.microsoft.com/ja-jp/ef/core/)
+  - [MySql.Data.EntityFrameworkCore](https://docs.microsoft.com/ja-jp/ef/core/providers/?tabs=dotnet-core-cli)
   - [Nugetパッケージ](https://www.nuget.org/packages/MySql.Data.EntityFrameworkCore)
   - [ドキュメント](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core.html)
+  
+  ORMはMicrosoftが提供しているEntity Framework Core以外もあるが、とりあえず標準のものを選択。  
+  JPAのようにSQLを記述しないタイプのORMなので、生SQLを書いて実装したい場合は、他のORMが選択肢となりそう。
 
-# データベース
-- #### [MySql](https://dev.mysql.com/doc/refman/8.0/en/)
+### [ASP.NET Core MVC](https://docs.microsoft.com/ja-jp/aspnet/core/mvc/overview?view=aspnetcore-3.1)
+
+### Webクライアントライブラリ
+  以下は.NETプロジェクトに最初から組み込まれている。
+　ビューおよびクライアントバリデーションがjQueryをベースにしている。
+  - [Bootstrap](https://getbootstrap.com)
+  - [jquery-validation](https://jqueryvalidation.org)
+  - [jQuery Unobtrusive Validation]()
