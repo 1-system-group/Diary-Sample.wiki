@@ -29,6 +29,26 @@
   - [Nugetパッケージ](https://www.nuget.org/packages/Microsoft.CodeAnalysis.FxCopAnalyzers)
   - [インストール](https://docs.microsoft.com/ja-jp/visualstudio/code-quality/install-fxcop-analyzers?view=vs-2019)
 
+---
+
+# ASP.NET Core
+[マニュアル](https://docs.microsoft.com/ja-jp/aspnet/core/?view=aspnetcore-3.1)
+
+### MVCフレームワーク
+- #### [ASP.NET Core MVC](https://docs.microsoft.com/ja-jp/aspnet/core/mvc/overview?view=aspnetcore-3.1)
+  - [Razor](https://docs.microsoft.com/ja-jp/aspnet/core/razor-pages/?view=aspnetcore-3.1&tabs=visual-studio)
+
+### Webクライアントライブラリ
+  以下は.NETプロジェクトに最初から組み込まれている。
+　ビューおよびクライアントバリデーションがjQueryをベースにしている。
+  - [Bootstrap](https://getbootstrap.com)
+  - [jquery-validation](https://jqueryvalidation.org)
+  - [jQuery Unobtrusive Validation]()
+
+---
+
+# データベース
+
 ### ORM
 - #### [Entity Framework Core](https://docs.microsoft.com/ja-jp/ef/core/)
   - [MySql.Data.EntityFrameworkCore](https://docs.microsoft.com/ja-jp/ef/core/providers/?tabs=dotnet-core-cli)
@@ -37,12 +57,3 @@
   
   ORMはMicrosoftが提供しているEntity Framework Core以外もあるが、とりあえず標準のものを選択。  
   JPAのようにSQLを記述しないタイプのORMなので、生SQLを書いて実装したい場合は、他のORMが選択肢となりそう。
-
-### [ASP.NET Core MVC](https://docs.microsoft.com/ja-jp/aspnet/core/mvc/overview?view=aspnetcore-3.1)
-
-### Webクライアントライブラリ
-  以下は.NETプロジェクトに最初から組み込まれている。
-　ビューおよびクライアントバリデーションがjQueryをベースにしている。
-  - [Bootstrap](https://getbootstrap.com)
-  - [jquery-validation](https://jqueryvalidation.org)
-  - [jQuery Unobtrusive Validation]()
