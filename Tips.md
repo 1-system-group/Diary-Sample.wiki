@@ -58,3 +58,11 @@
   
   ORMはMicrosoftが提供しているEntity Framework Core以外もあるが、とりあえず標準のものを選択。  
   JPAのようにSQLを記述しないタイプのORMなので、生SQLを書いて実装したい場合は、他のORMが選択肢となりそう。
+
+---
+
+# テスト
+[単体テスト](https://docs.microsoft.com/ja-jp/dotnet/core/testing/?pivots=xunit)
+
+### テストフレームワーク
+  - [xUnit](https://xunit.net/)
