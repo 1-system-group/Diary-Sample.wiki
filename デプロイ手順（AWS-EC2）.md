@@ -20,13 +20,10 @@
      `既存のセキュリティグループを選択する`を選択し、`sg-03a02b7a7baea69c9`を選択する  
 　　　`確認と作成`ボタンを押下
          <img width="1440" alt="スクリーンショット 2020-07-02 21 41 00" src="https://user-images.githubusercontent.com/15532048/86505241-25fdff80-bdfd-11ea-956c-d76248b187f9.png">
-    - #### ステップ 7: ステップ 7: インスタンス作成の確認    
-　　　`起動`ボタンを押下
-
-    - #### キーペアの選択    
+    - #### ステップ 7: インスタンス作成の確認  `起動`ボタンを押下  
+    - キーペアの選択  
 　　　`既存のキーペアを選択`を選択し、`Diary-Sample`を選択  
 　　　`インスタンスの作成`ボタンを押下  
-
          <img width="699" alt="スクリーンショット 2020-07-02 21 46 09" src="https://user-images.githubusercontent.com/15532048/86505246-31e9c180-bdfd-11ea-8507-ebd7b5bd9c35.png">
     - インスタンスの作成が始まり、インスタンスの状態が`runnning`になれば起動完了です  
          <img width="1188" alt="スクリーンショット 2020-07-02 21 46 51" src="https://user-images.githubusercontent.com/15532048/86505255-3c0bc000-bdfd-11ea-81b9-be932af038b3.png">
@@ -34,7 +31,6 @@
 4. #### sshでインスタンスに接続する
     - #### 接続ボタンを押下する  
     <img width="877" alt="スクリーンショット 2020-07-04 15 41 35" src="https://user-images.githubusercontent.com/15532048/86506716-05d63c80-be0d-11ea-84e8-ccff4fed969c.png">
-
     <img width="886" alt="スクリーンショット 2020-07-02 21 51 51" src="https://user-images.githubusercontent.com/15532048/86506719-11296800-be0d-11ea-8047-b317c615b4fe.png">  
 
     - #### 上記説明にしたがいPCからインスタンスにssh接続を行う。
