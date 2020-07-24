@@ -71,7 +71,7 @@
 結合テスト
 
 - E2Eテスト
-  - [cypress](https://www.cypress.io/)
+  - [cypress](https://www.cypress.io/)  
     cypressはnodejs製のE2Eテストフレームワーク。  
     サポートするブラウザはChromeとEdge、FireFoxはベータ対応のため、クロスブラウザテストというよりは1つのブラウザでのUIテストを行う目的に向いている。  
     スクリプトはjsで記述する（jQueryの書き方に近い）  
