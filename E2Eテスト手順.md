@@ -23,16 +23,30 @@
     > nvm install <LTSの最新version>
     > nvm use <LTSの最新version>
     ```
-3. cypressのインストール
+3. cypressのインストール（初回のみ。DiarySampleのリポジトリにはすでにコミット済）
     ```
     > cd <インストールしたいパス>
     > mkdir cypress
     > npm install cypress --save-dev
     ```
 
-4. cypressの設定
-
+4. cypressの設定  
+    cypressの設定は`cypress.json`で行う。
+    - projectId ・・・cypressのダッシュボードと紐づけるID（ローカルでテストする場合は設定不要）
+    - baseUrl ・・・テスト対象のURL（ローカルでは`https://localhost:5001`に書き換える）
+    - integrationFolder ・・・テストソースフォルダの相対パスを指定
+    その他の設定は[ここ](https://docs.cypress.io/guides/references/configuration.html#Folders-Files)を参照
 5. cypressの起動
     ```
+    # e2eフォルダの下に移動する
+    > cd e2e
+    # cypressを起動する
     > ./node_modules/.bin/cypress open
     ```
+    ![スクリーンショット 2020-08-15 133012](https://user-images.githubusercontent.com/15532048/90305362-c2d3b280-defc-11ea-99ab-ac028893817d.png)
+
+6. テストの実施
+    - Run all specs ・・・ 全てのテストを上から順に実施する
+    - 各テストをクリック ・・・ クリックしたテストのみ実施する
+
+    テストを追加する際は`integrationFolder`にjsファイルを追加する
