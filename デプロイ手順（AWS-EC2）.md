@@ -71,3 +71,13 @@
     　docker build -f Dockerfile -t diary_sample_app_1  ..
     　docker run --network diary-sample_default -p 80:80 diary_sample_app_1
     ```
+
+---
+
+### docker buildするとimageのゴミがたまる
+DiarySampleのプロジェクトをdocker buildするとテンポラリイメージがたまってしまう。  
+停止したコンテナ、未使用のイメージを削除するには以下を実行すると起動中のコンテナ・イメージ以外削除できる。
+
+```
+> docker system prune
+```
