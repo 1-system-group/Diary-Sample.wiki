@@ -1,21 +1,21 @@
-# Redisの操作
+# redisの操作
 
-Redisの起動
+redisの起動
 ```
 > docker-compose up -d
 ```
 
-RedisのコンテナIDを確認
+redisのコンテナIDを確認
 ```
 > docker ps
 ```
 
-Redisのコンテナにアクセス
+redisのコンテナにアクセス
 ```
 > docker exec -it <redisのコンテナID> /bin/bash
 ```
 
-Redis-cliの起動
+redis-cliの起動
 ```
 # redis-cli
 ```
@@ -35,12 +35,12 @@ Redis-cliの起動
 127.0.0.1:6379> get <キー>
 ```
 
-Redis-cliを終了する
+redis-cliを終了する
 ```
 127.0.0.1:6379> exit
 ```
 
-Redisのコンテナから抜ける
+redisのコンテナから抜ける
 ```
 # exit
 ```
