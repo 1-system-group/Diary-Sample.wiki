@@ -103,3 +103,6 @@ AWSと比較してサービスの種類は少ないが、Webアプリケーシ�
     ```
   ※ heroku-redisの環境変数は勝手に更新される  
      heroku-redisから提供される`REDIS_URL`、`REDIS_TLS_URL`を使用していると勝手に更新されてアプリが動かくなった。（別の環境変数を作成して設定したほうが良いかも）
+
+  参考サイト  
+  https://stackexchange.github.io/StackExchange.Redis/Configuration.html
