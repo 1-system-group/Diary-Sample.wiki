@@ -79,6 +79,27 @@ AWSと比較してサービスの種類は少ないが、Webアプリケーシ�
   dyno上にDockerコンテナを立ててアプリケーションを動かすためには、以下を行う必要がある。
   - アプリケーションにDockrfileを用意する
   - heroku.ymlを用意する
+  heroku.ymlを用意することによって、Heroku Gitにpushしたタイミングで、  
+  heroku.ymlに指定されたDockerfileを使用して、コンテナを立ち上げ、それをアプリケーションとしてデプロイしてくれる。
 
   参考サイト  
   https://eiken7.hatenablog.com/entry/2020/08/05/223523
+
+- #### 環境変数
+  アプリケーションサーバの環境変数を確認するには以下のコマンドで確認する。
+  ```
+  heroku config
+  ```
+- JawsDBとheroku-redisへの接続  
+  それぞれ環境変数に接続先情報を用意されているが、.NETアプリから接続する際の接続文字列のフォーマットとは異なるので、  
+  以下のフォーマットに変更して設定する必要がある。
+  - JAWSDB_URL
+    ```
+    server=（URL）;port=（ポート番号）;database=（DB名）;userid=（ユーザID）;pwd=（パスワード）;sslmode=Required;
+    ```
+  - REDIS_URL
+    ```
+    （URL）:（ポート番号）,password=（パスワード）
+    ```
+  ※ heroku-redisの環境変数は勝手に更新される  
+     heroku-redisから提供される`REDIS_URL`、`REDIS_TLS_URL`を使用していると勝手に更新されてアプリが動かくなった。（別の環境変数を作成して設定したほうが良いかも）
